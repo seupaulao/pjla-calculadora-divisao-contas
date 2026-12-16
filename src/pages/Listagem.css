@@ -1,0 +1,107 @@
+.listagemContainer {
+  padding: 18px;
+}
+
+.listagemEmpty {
+  margin-top: 20px;
+  color: #666;
+  text-align: center;
+}
+
+.listagemList {
+  margin-top: 18px;
+  background: transparent;
+  padding: 0;
+}
+
+.listagemItem {
+  --background: #f8fafc;
+  --border-radius: 12px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  --inner-padding-end: 0;
+}
+
+.listagemItemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 4px 0;
+  gap: 8px;
+}
+
+.listagemData {
+  font-size: 13px;
+  color: #5f6368;
+  flex: 1;
+}
+
+.listagemTotal {
+  font-weight: 700;
+  font-size: 14px;
+  color: #1a1a2e;
+  white-space: nowrap;
+}
+
+.listagemViewBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0054e9;
+  font-size: 22px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.listagemViewBtn:hover {
+  background: rgba(0, 84, 233, 0.1);
+}
+
+.modalContent {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.modalBody {
+  padding: 20px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.modalData,
+.modalTotal {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: #1a1a2e;
+}
+
+.modalAmigosHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 60px;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 2px solid #e2e8f0;
+  font-weight: 700;
+  font-size: 13px;
+  color: #5f6368;
+  margin-top: 12px;
+}
+
+.modalAmigoRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 60px;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #1a1a2e;
+}
+
+.modalCloseBtn {
+  margin-top: 20px;
+}

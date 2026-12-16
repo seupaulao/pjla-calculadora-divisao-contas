@@ -1,0 +1,7 @@
+{
+  "name": "pjla-calculadora-divisao-contas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
